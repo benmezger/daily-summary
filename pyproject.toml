@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "click>=8.5.0",
-    "ollama>=0.6.3",
+    "ollama>=0.6.4",
     "pydantic>=2.14.2",
     "pydash>=8.1.0",
     "tenacity>=9.2.1",
